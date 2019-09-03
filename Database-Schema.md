@@ -19,7 +19,6 @@ Welcome to the OkayCutePaw wiki!
 | age | integer| not null |
 | about me | text |  |
 | hobbies | text | |
-| What I'm Looking for| text | |
 
 ### Questions
 | Column Name   | Data Ty       | Desc  |
