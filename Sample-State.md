@@ -56,6 +56,7 @@
         text: 'Bork'
       }
     }
+  }
   },
   errors: {
     login: ["Sorry, incorrect username/password"],
@@ -63,5 +64,7 @@
   ui: {
     loading: true/false
   }
-  session: { currentUserId: 1}
+  session: { currentUserId: 1
+  }
+  
 }
