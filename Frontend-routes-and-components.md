@@ -3,7 +3,7 @@
      * App
         * NavBar
         * Main Compononent
-        * Footer (unsure)
+        * Footer 
 ### Components to be rendered between the navbar and footer`
 
 * `/ 
