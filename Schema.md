@@ -9,7 +9,7 @@
 |  `email`       | string        |   not null, unique |
 | `password_digest` | string      |    not null |
 | `session_token` | string | not null, indexed, unique|
-| `quiz_id`       | integer  | unique, indexed|
+| `question_answer_id`       | integer  | unique, indexed|
 | `created_at`    | datetime | not null | 
 | `updated_at`    | datetime | not null |
 | `name`          | string   | not null |
