@@ -1,17 +1,28 @@
-1. ### Hosting on Heroku
+# MVP List
 
-2. ### New Account creation, login, and guest/demo login 
+OkayCutePaw, a Ok Cupid clone, is a social media application that allows users to allow users to match with the personalities of other pets or people. 
+
+### 1.  Hosting on Heroku
+
+### 2. New Account creation, login, and guest/demo login (2 days)
   * Users can use a demo login to try the site. 
-  * Users can sign up sign in and log out
-  * Users can user certain features without logging in (viewing other profiles or taking quizzes)
+  * Users can sign up, sign in, and log out
+  * Users can't use certain features without logging in (viewing other profiles or sending messages)
 
-3. ### Browse and search other users by location and 'looking for'
+### 3. Browse and search other users by location and 'looking for' (2 days)
+  *Users can find other users based on location
+  *Users can find other users based on what they are looking for
 
-4. ### Messaging
+### 4. Messaging (2 days)
   * Users can send messages to other users
+  * Users can respond to messages
 
-5. ### Match Percentages based on question answers
+### 5. Personality Questions (2 days)
+  * Users can take personality questions
+  * Questions may only be answered once per user
 
-6. ### block or hide other users
+### 6. Match Percentages based on question answers (2 days)
+  * Answers from each are compared to each other to yield a percentage
+  * Match Percentages are displayed on profiles when browsing through them
 
-7. ### Mark importance of questions and weight accordingly in % match
+### 7.  Production README
