@@ -18,8 +18,8 @@
 * `/users/:userId`
    * `Profile Component`
      * `Profile info components`
-   * Right bar component
-   * Match Question Component
+   * `Right bar component`
+   * `Match Question Component`
 * `/user/chatroom/id`
   * `Chatroom message container`
     * chat message component
