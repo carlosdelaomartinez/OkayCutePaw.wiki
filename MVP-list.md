@@ -17,7 +17,7 @@ OkayCutePaw, a Ok Cupid clone, is a social media application that allows users t
   * Users can send messages to other users
   * Users can respond to messages
 
-### 5. Personality Questions (1 days)
+### 5. Personality Questions (1 day)
   * Users can take personality questions
   * Questions may only be answered once per user
 
