@@ -1,12 +1,12 @@
 ## Front end routes
-  * Root
-     * App
-        * NavBar
-        * Main Compononent
-        * Footer 
+  * `Root`
+     * `App`
+        * `NavBar`
+        * `Main Component`
+        * `Footer` 
 ### Components to be rendered between the navbar and footer`
 
-* `/ 
+* `/`
   * `Splash`
 * `/login`
   * `SessionForm`
