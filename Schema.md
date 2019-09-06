@@ -31,7 +31,7 @@
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
-| `question_id`      | integer        | not null, indexed, unique |
+| `question_id`      | integer        | not null, indexed |
 |  `answer`        | boolean        |   not null |
 | `user_id`      | integer  | unique, indexed|
 
