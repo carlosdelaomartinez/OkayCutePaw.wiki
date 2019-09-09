@@ -24,6 +24,10 @@
 | `created_at`    | datetime | not null | 
 | `updated_at`    | datetime | not null |
 
+   * index on `username`, unique: true
+   * index on `session_token` unique: true
+   * `question_answer_id` references `question_answers`
+
 ## Questions
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
@@ -31,6 +35,7 @@
 | `question_id`      | integer        | not null, indexed, unique |
 |  `question`       | string        |   not null |
 
+   * index on `question_id`
 
 ## Questions_answers
 | column name   | data type      | details  |
@@ -39,6 +44,9 @@
 | `question_id`      | integer        | not null, indexed |
 |  `answer`        | boolean        |   not null |
 | `user_id`      | integer  | unique, indexed|
+
+   * `question_id` references `questions`
+   * index on `user_id`
 
 ## Chatroom
 | column name   | data type      | details  |
@@ -57,4 +65,10 @@
 | `created_at`    | datetime | not null | 
 | `updated_at`    | datetime | not null |
 
+   * `author` references users
+   * index on `author_id`
+   * `receiver_id` references user
+   * `chatroom_id` references chatroom`
+   * index on `author_id`
+   * index on `receiver_id`
 
