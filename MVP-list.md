@@ -10,8 +10,9 @@ OkayCutePaw, a Ok Cupid clone, is a social media application that allows users t
   * Users can't use certain features without logging in (viewing other profiles or sending messages)
 
 ### 3. Browse and search other users by location and 'looking for' (2 days)
-  *Users can find other users based on location
-  *Users can find other users based on what they are looking for
+
+   * Users can find other users based on location
+   * Users can find other users based on what they are looking for
 
 ### 4. Messaging (2 days)
   * Users can send messages to other users
