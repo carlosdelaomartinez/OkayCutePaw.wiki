@@ -68,7 +68,7 @@
    * `author` references users
    * index on `author_id`
    * `receiver_id` references user
-   * `chatroom_id` references chatroom`
+   * `chatroom_id` references `chatroom`
    * index on `author_id`
    * index on `receiver_id`
 
