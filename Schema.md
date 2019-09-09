@@ -1,6 +1,6 @@
 
 # DATABASE SCHEMA
-## Users
+## `users`
 
 | column Name   | data type       | details  |
 | ------------- |:-------------:| -----:|
@@ -28,7 +28,7 @@
    * index on `session_token` unique: true
    * `question_answer_id` references `question_answers`
 
-## Questions
+## `questions`
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer        | not null, primary key |
@@ -37,7 +37,7 @@
 
    * index on `question_id`
 
-## Questions_answers
+## `questions_answers`
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
@@ -48,13 +48,13 @@
    * `question_id` references `questions`
    * index on `user_id`
 
-## Chatroom
+## `chatroom`
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
 
 
-## Messages
+## `messages`
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
