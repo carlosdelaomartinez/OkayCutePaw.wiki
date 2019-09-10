@@ -9,13 +9,12 @@
 | `name`          | string   | not null |
 | `password_digest` | string      |    not null |
 | `session_token` | string | not null, indexed, unique|
-| `looking for` | string | not null |
+| `looking_for` | string | not null |
 | `distance` | integer | not null |
-| `question_answer_id`       | integer  | unique, indexed|
 | `age` | integer| not null |
 | `human` | string | not null |
 | `gender` | string | |
-| `about me` | text |  |
+| `about_me` | text |  |
 | `aspirations` | text |  |
 | `talent` | text |  |
 | `traits` | text |  |
@@ -32,18 +31,15 @@
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer        | not null, primary key |
-| `question_id`      | integer        | not null, indexed, unique |
 |  `question`       | string        |   not null |
-
-   * index on `question_id`
 
 ## `question_answers`
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
-| `question_id`      | integer        | not null, indexed |
+| `question_id`      | integer        | not null, indexed, foreign key |
 |  `answer`        | boolean        |   not null |
-| `user_id`      | integer  | unique, indexed|
+| `user_id`      | integer  | unique, indexed, foreign key|
 
    * `question_id` references `questions`
    * index on `user_id`
@@ -58,9 +54,9 @@
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
-| `author_id`     | integer        | not null  |
-| `receiver_id`     | integer        | not null |
-| `chatroom_id`     | integer        | not null |
+| `author_id`     | integer        | not null, foreign key  |
+| `receiver_id`     | integer        | not null, foreign key |
+| `chatroom_id`     | integer        | not null, foreign key |
 | `message`     | text      | not null |
 | `created_at`    | datetime | not null | 
 | `updated_at`    | datetime | not null |
