@@ -27,8 +27,25 @@
       }
     },
     questions: {
-
+      1: { 
+       id: 1, 
+       question: 'Do you like to walk?'
+      }
     },
+    question_answers:{
+      1: {
+        id: 1, 
+        question_id: 1, 
+        answer: true,
+        user_id: 1
+       },
+      2: {
+        id: 2, 
+        question_id: 1, 
+        answer: true,
+        user_id: 2
+       }
+     },
     chatroom: {
       2: {
         id: 2,
