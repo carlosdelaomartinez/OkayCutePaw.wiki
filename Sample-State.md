@@ -5,9 +5,6 @@
       1: {
         id: 1,
         email: 'thorpup@aa.com',
-        password_digest:, '123124213213213',
-        session_token: 'asdfafasdfadsfadf',
-        quiz_id: 2,
         name: 'Thor',
         gender: 'M',
         age: 7,
@@ -20,9 +17,6 @@
       2: {
         id: 2,
         email: 'tysonthedog@aa.com',
-        password_digest:, '12312321fdsdaf213',
-        session_token: 'asdf312312f12fadsfadf',
-        quiz_id: 2,
         name: 'Tyson',
         gender: 'M',
         age: 4,
@@ -46,14 +40,14 @@
     messages: {
       3: {
         id: 3,
-        author_id: 1,
-        chatroom_id: 2,
+        authorId: 1,
+        chatroomId: 2,
         text: 'hello'
       },
       8: {
         id: 8,
-        author_id: 7, 
-        chatroom_id: 2,
+        authorId: 7, 
+        chatroomId: 2,
         text: 'Bork'
       }
     }
