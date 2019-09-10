@@ -32,18 +32,18 @@
        question: 'Do you like to walk?'
       }
     },
-    question_answers:{
+    questionAnswers:{
       1: {
         id: 1, 
-        question_id: 1, 
+        questionId: 1, 
         answer: true,
-        user_id: 1
+        userId: 1
        },
       2: {
         id: 2, 
-        question_id: 1, 
+        questionId: 1, 
         answer: true,
-        user_id: 2
+        userId: 2
        }
      },
     chatroom: {
