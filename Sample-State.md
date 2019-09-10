@@ -26,9 +26,6 @@
         hobbies: 'eating',        
       }
     },
-    quizzes: {
-
-    }, 
     questions: {
 
     },
