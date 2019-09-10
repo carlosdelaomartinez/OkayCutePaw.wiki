@@ -8,7 +8,7 @@
         name: 'Thor',
         gender: 'M',
         age: 7,
-        about_me: 'like pats',
+        aboutMe: 'like pats',
         lookingFor: 'human that gives pats',
         location: 94806,
         hobbies: 'chasing squirrels',        
