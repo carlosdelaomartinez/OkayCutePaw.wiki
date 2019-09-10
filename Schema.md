@@ -37,7 +37,7 @@
 
    * index on `question_id`
 
-## `questions_answers`
+## `question_answers`
 | column name   | data type      | details  |
 | ------------- |:-------------:| -----:|
 | `id`     | integer        | not null, primary key |
