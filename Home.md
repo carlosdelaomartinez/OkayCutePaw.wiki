@@ -1,7 +1,7 @@
 Welcome to the OkayCutePaw wiki!
 Matching pets to owners!
 
-[Place Holder Link to Live Page](https://google.com)
+[OkayCutePaw](https://okaycutepaw.herokuapp.com/#/)
 
 * [MVP list](https://github.com/carlosdelaomartinez/OkayCutePaw/wiki/MVP-list)
 * [Schema](https://github.com/carlosdelaomartinez/OkayCutePaw/wiki/Schema)
